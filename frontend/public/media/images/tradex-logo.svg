@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 48" width="210" height="48">
+  <defs>
+    <linearGradient id="txLogoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <linearGradient id="txLogoAccent" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="url(#txLogoBg)" />
+  <path d="M12 14 L21 24 L12 34" fill="none" stroke="#ffffff" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32 34 L23 24" fill="none" stroke="#93c5fd" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23 24 L32 14" fill="none" stroke="url(#txLogoAccent)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+  <polyline points="26,13.5 32.5,13.5 32.5,20" fill="none" stroke="url(#txLogoAccent)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="54" y="33" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.6">
+    <tspan fill="#0f172a">Trade</tspan><tspan fill="#2563eb">X</tspan>
+  </text>
+</svg>

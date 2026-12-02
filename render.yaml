@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: tradex-app
+    runtime: node
+    plan: free
+    buildCommand: npm install --prefix backend && npm install --prefix dashboard && npm run build --prefix dashboard
+    startCommand: npm start --prefix backend
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 20.18.1
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URL
+        sync: false
+      - key: SECRET
+        generateValue: true
+      - key: TEJHQ_API_KEY
+        sync: false
+      - key: TEJHQ_BASE_URL
+        value: https://api.tejhq.dev/v1
